@@ -1,94 +1,56 @@
 <div align="center">
 
-<img src="assets/banner.svg?v=2" alt="xMqR, arquiteto de comunidades e desenvolvedor de aplicativos" width="100%">
+<img src="assets/title.svg" alt="Jensen Molina (xMqR)" width="100%">
 
-<br>
+Desenvolvedor de aplicativos, designer gráfico intermediário e gestor de comunidades no Fluxer e no Discord.
 
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-4a5a65?style=for-the-badge&logo=linktree&logoColor=c1ced7)](https://bit.ly/xmqr)
-[![Discord](https://img.shields.io/badge/Discord-4a5a65?style=for-the-badge&logo=discord&logoColor=c1ced7)](https://discord.com/users/1035619333730205846)
-[![Fluxer](https://img.shields.io/badge/Fluxer-4a5a65?style=for-the-badge&logoColor=c1ced7)](https://fluxer.com/users/1561676586179100672)
-[![Global](https://img.shields.io/badge/Global--APP-4a5a65?style=for-the-badge&logo=github&logoColor=c1ced7)](https://github.com/Global-APP)
-
-<img src="assets/divider.svg?v=2" alt="" width="100%">
+<sub>[English](README.en.md)</sub>
 
 </div>
 
-## Sobre mim
+---
 
-Crio projetos no Discord desde 2022, entre servidores, bots e eventos, e de vez em quando viro desenvolvedor de aplicativos. Gosto de pegar uma ideia e colocá-la em prática.
+<h2 align="center">
+  <img src="assets/title-skills.svg" alt="Skills" width="100%">
+</h2>
 
-| | |
-|---|---|
-| **Comunidades** | Criação e gerenciamento de servidores de qualquer porte, com foco em funcionalidade e experiência de quem participa |
-| **Administração** | Moderação de comunidades e equipes |
-| **Design** | Identidades visuais e olhar estético apurado |
-| **Marketing** | Noções de marketing digital para crescimento e engajamento |
+<p align="center">
+<a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="assets/stack/javascript.svg" alt="JavaScript" title="JavaScript" width="40" height="40"></a>&nbsp;&nbsp;
+<a href="https://developer.mozilla.org/docs/Web/CSS"><img src="assets/stack/css.svg" alt="CSS" title="CSS" width="40" height="40"></a>&nbsp;&nbsp;
+<a href="https://developer.mozilla.org/docs/Web/HTML"><img src="assets/stack/html.svg" alt="HTML" title="HTML" width="40" height="40"></a>&nbsp;&nbsp;
+<a href="https://nodejs.org"><img src="assets/stack/nodejs.svg" alt="Node.js" title="Node.js" width="40" height="40"></a>&nbsp;&nbsp;
+<a href="https://bun.sh"><img src="assets/stack/bun.svg" alt="Bun" title="Bun" width="40" height="40"></a>&nbsp;&nbsp;
+<a href="https://www.mongodb.com"><img src="assets/stack/mongodb.svg" alt="MongoDB" title="MongoDB" width="40" height="40"></a>&nbsp;&nbsp;
+<a href="https://supabase.com"><img src="assets/stack/supabase.svg" alt="Supabase" title="Supabase" width="40" height="40"></a>&nbsp;&nbsp;
+<a href="https://vercel.com"><img src="assets/stack/vercel.svg" alt="Vercel" title="Vercel" width="40" height="40"></a>&nbsp;&nbsp;
+<a href="https://claude.ai"><img src="assets/stack/claude.svg" alt="Claude" title="Claude" width="40" height="40"></a>&nbsp;&nbsp;
+<a href="https://opencode.ai"><img src="assets/stack/opencode.svg" alt="OpenCode" title="OpenCode" width="40" height="40"></a>&nbsp;&nbsp;
+<a href="https://www.adobe.com/products/photoshop.html"><img src="assets/stack/photoshop.svg" alt="Photoshop" title="Photoshop" width="40" height="40"></a>&nbsp;&nbsp;
+<a href="https://remixicon.com"><img src="assets/stack/remixicon.svg" alt="Remix Icon" title="Remix Icon" width="40" height="40"></a>&nbsp;&nbsp;
+</p>
 
-<div align="center">
-<img src="assets/divider.svg?v=2" alt="" width="100%">
-</div>
+---
 
-## Projetos
+<h2 align="center">
+  <img src="assets/title-sobre-mim.svg" alt="Sobre mim" width="100%">
+</h2>
 
-<div align="center">
+Crio projetos no Discord desde 2022, entre servidores, bots e eventos, e hoje também no Fluxer. Monto e gerencio comunidades de qualquer porte, com foco em funcionalidade e na experiência de quem participa, e cuido da moderação de comunidades e equipes. Desenvolvo aplicativos, trabalho com identidades visuais como designer gráfico e uso noções de marketing digital para fazer cada projeto crescer e engajar. Gosto de pegar uma ideia e colocá-la em prática.
 
-<a href="https://ouce.site"><img src="assets/ouce.svg?v=2" alt="Ouce: player de música com slowed, reverb e speed up" width="100%"></a>
+---
 
-[![Site](https://img.shields.io/badge/ouce.site-4a5a65?style=flat-square&labelColor=2a3238&logoColor=c1ced7)](https://ouce.site)
-[![Código](https://img.shields.io/badge/c%C3%B3digo-xMqRs%2FOuce-4a5a65?style=flat-square&labelColor=2a3238&logo=github&logoColor=c1ced7)](https://github.com/xMqRs/Ouce)
+<h2 align="center">
+  <img src="assets/title-projetos.svg" alt="Projetos" width="100%">
+</h2>
 
-<br><br>
+- <img src="assets/projects/global.svg" alt="" width="28" height="28" align="center">&nbsp; **[Global](https://globalbot.site)**: chat global que conecta servidores do Fluxer em uma única conversa.
+- <img src="assets/projects/ouce.svg" alt="" width="28" height="28" align="center">&nbsp; **[Ouce](https://ouce.site)**: player de música com slowed, reverb e speed up.
+- <img src="assets/projects/x-liquid-glass.svg" alt="" width="28" height="28" align="center">&nbsp; **[X Liquid Glass](https://github.com/xMqRs/x-liquidglass)**: temas CSS que deixam o Fluxer com cara de vidro transparente e emojis no estilo iOS.
+- <img src="assets/projects/xcriaumsite.svg" alt="" width="28" height="28" align="center">&nbsp; **[#XCriaUmSite](https://xmqrs.github.io)**: meu espaço no GitHub Pages com os sites que eu crio.
 
-<a href="https://github.com/Global-APP/global"><img src="assets/global.svg?v=2" alt="Global: chat global entre comunidades do Fluxer" width="100%"></a>
+<h2 align="center">
+  <img src="assets/title-contribuicoes.svg" alt="Contribuições" width="100%">
+</h2>
 
-[![Código](https://img.shields.io/badge/c%C3%B3digo-Global--APP%2Fglobal-4a5a65?style=flat-square&labelColor=2a3238&logo=github&logoColor=c1ced7)](https://github.com/Global-APP/global)
-[![Adicionar ao servidor](https://img.shields.io/badge/adicionar%20ao%20servidor-4a5a65?style=flat-square&labelColor=2a3238&logoColor=c1ced7)](https://web.fluxer.app/oauth2/authorize?client_id=1562253521942745089&scope=bot&permissions=22527189434367169)
-
-<br><br>
-
-<a href="https://globalbot.site"><img src="assets/globalwebsite.svg?v=2" alt="GlobalWebsite: site oficial do Global" width="100%"></a>
-
-[![Site](https://img.shields.io/badge/globalbot.site-4a5a65?style=flat-square&labelColor=2a3238&logoColor=c1ced7)](https://globalbot.site)
-[![Código](https://img.shields.io/badge/c%C3%B3digo-Global--APP%2FGlobalWebsite-4a5a65?style=flat-square&labelColor=2a3238&logo=github&logoColor=c1ced7)](https://github.com/Global-APP/GlobalWebsite)
-
-<br>
-
-<img src="assets/divider.svg?v=2" alt="" width="100%">
-
-</div>
-
-## Ferramentas
-
-<div align="center">
-
-![JavaScript](https://img.shields.io/badge/JavaScript-4a5a65?style=for-the-badge&logo=javascript&logoColor=c1ced7)
-![HTML](https://img.shields.io/badge/HTML-4a5a65?style=for-the-badge&logo=html5&logoColor=c1ced7)
-![CSS](https://img.shields.io/badge/CSS-4a5a65?style=for-the-badge&logo=css3&logoColor=c1ced7)
-![Node.js](https://img.shields.io/badge/Node.js-4a5a65?style=for-the-badge&logo=nodedotjs&logoColor=c1ced7)
-![Bun](https://img.shields.io/badge/Bun-4a5a65?style=for-the-badge&logo=bun&logoColor=c1ced7)
-![MongoDB](https://img.shields.io/badge/MongoDB-4a5a65?style=for-the-badge&logo=mongodb&logoColor=c1ced7)
-![Supabase](https://img.shields.io/badge/Supabase-4a5a65?style=for-the-badge&logo=supabase&logoColor=c1ced7)
-![Vercel](https://img.shields.io/badge/Vercel-4a5a65?style=for-the-badge&logo=vercel&logoColor=c1ced7)
-![Discord](https://img.shields.io/badge/Discord-4a5a65?style=for-the-badge&logo=discord&logoColor=c1ced7)
-
-</div>
-
-## Contribuições
-
-- **Global**, desenvolvedor: conecta comunidades brasileiras sem sair do próprio servidor
-- **Ouce**, criador: ouça a sua música, do seu jeito
-- **#XCriaUmSite**, criador: [meu primeiro site](https://github.com/xMqRs/xMqRs.github.io)
-- **Comunidade Pudinesca**, moderador
-
-## Números
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=xMqRs&show_icons=true&hide_border=true&bg_color=4a5a65&title_color=c1ced7&text_color=e7edf0&icon_color=c1ced7&ring_color=c1ced7&border_radius=16" alt="Estatísticas do GitHub">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xMqRs&layout=compact&hide_border=true&bg_color=4a5a65&title_color=c1ced7&text_color=e7edf0&border_radius=16" alt="Linguagens mais usadas">
-
-<br><br>
-
-<img src="assets/footer.svg?v=2" alt="Projetos nascem de ideias colocadas em prática" width="100%">
-
-</div>
+- <img src="assets/projects/tides.svg" alt="" width="28" height="28" align="center">&nbsp; **[Tides](https://tides.plus)**: bot de música para Discord com busca por IA e todas as fontes de música em um só lugar.
+- <img src="assets/projects/aspen.svg" alt="" width="28" height="28" align="center">&nbsp; **[Aspen](https://aspenzito.pro)**: projeto em que colaborei no desenvolvimento.
